@@ -1,0 +1,149 @@
+
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fa;
+    color: #172c46;
+}
+
+/* HEADER CONTAINER */
+.Header-container {
+    width: 100%;
+    background-color: #1c385c;
+    color: white;
+}
+
+/* PREHEADER */
+.preheader {
+    width: 100%;
+    height: 27px;
+    padding: 0 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #122640;
+    font-size: 12px;
+}
+
+/* MAIN HEADER */
+header {
+    width: 100%;
+    height: 50px;
+    padding: 0 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #1c385c;
+}
+
+/* LOGO */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #70d6ed;
+}
+
+/* BREADCRUMBS */
+.breadcrumbs {
+    width: 100%;
+    height: 28px;
+    padding: 0 5%;
+
+    display: flex;
+    align-items: center;
+
+    background-color: #122640;
+    color: #70d6ed;
+    font-size: 13px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #122640;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h3 {
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #70d6ed;
+}
+
+.footer .copyright {
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+
+    header {
+        height: auto;
+        min-height: 50px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 5%;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
